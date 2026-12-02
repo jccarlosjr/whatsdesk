@@ -1,0 +1,17 @@
+.venv
+.git
+.gitignore
+__pycache__
+*.pyc
+db.sqlite3
+staticfiles
+postgres_data
+redis_data
+minio_data
+media
+storage
+uploads
+.env
+*.pem
+*.key
+.cursor
